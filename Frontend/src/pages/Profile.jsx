@@ -7,6 +7,7 @@ import {
   FaList,
   FaUser,
   FaUserPlus,
+  FaHeadphones,
 } from "react-icons/fa";
 import { api, mediaUrl } from "../api/api";
 import { useAuth } from "../contex/AuthContext";
@@ -27,36 +28,76 @@ export default function Profile() {
       api("/playlists"),
     ])
       .then(([h, l, p]) => {
-        setHistory(h);
-        setLiked(l);
-        setPlaylists(p);
+        setHistory(Array.isArray(h) ? h : []);
+        setLiked(Array.isArray(l) ? l : []);
+        setPlaylists(Array.isArray(p) ? p : []);
       })
       .catch(console.error);
   }, []);
 
   const initials = (user?.username || "U").slice(0, 1).toUpperCase();
+  const shortcuts = [
+    {
+      label: "Liked Songs",
+      count: `${liked.length} tracks`,
+      icon: <FaHeart />,
+      action: () => nav("/liked"),
+      className: "profile-shortcut-liked",
+    },
+    {
+      label: "Recently Played",
+      count: `${history.length} tracks`,
+      icon: <FaHistory />,
+      action: () => nav("/history"),
+      className: "profile-shortcut-history",
+    },
+    {
+      label: "Your Playlists",
+      count: `${playlists.length} playlists`,
+      icon: <FaList />,
+      action: () => nav("/playlists"),
+      className: "profile-shortcut-playlists",
+    },
+    {
+      label: "Following",
+      count: `${user?.followedArtists?.length || 0} artists`,
+      icon: <FaUserPlus />,
+      action: () => nav("/artists"),
+      className: "profile-shortcut-following",
+    },
+  ];
 
   return (
-    <div className="page-padding profile-page">
+    <div className="page-padding profile-page profile-redesign">
       <section className="profile-hero">
-        <div className="profile-avatar-large">{initials}</div>
-        <div className="profile-copy">
-          <span className="eyebrow">YOUR PROFILE</span>
-          <h1>{user?.username || "Music lover"}</h1>
-          <p>{user?.email}</p>
-          <div className="profile-stats">
-            <span>
-              <b>{liked.length}</b> liked songs
-            </span>
-            <span>
-              <b>{history.length}</b> recent plays
-            </span>
-            <span>
-              <b>{playlists.length}</b> playlists
-            </span>
-            <span>
-              <b>{user?.followedArtists?.length || 0}</b> following
-            </span>
+        <div className="profile-hero-art">
+          <span>YOUR SOUND.</span>
+          <span>YOUR SPACE.</span>
+        </div>
+        <div className="profile-hero-content">
+          <div className="profile-avatar-large">{initials}</div>
+          <div className="profile-copy">
+            <span className="eyebrow">LISTENER PROFILE</span>
+            <h1>{user?.username || "Music lover"}</h1>
+            {user?.email && <p>{user.email}</p>}
+            <div className="profile-stats">
+              <span>
+                <b>{liked.length}</b>
+                <small>Liked songs</small>
+              </span>
+              <span>
+                <b>{history.length}</b>
+                <small>Recent plays</small>
+              </span>
+              <span>
+                <b>{playlists.length}</b>
+                <small>Playlists</small>
+              </span>
+              <span>
+                <b>{user?.followedArtists?.length || 0}</b>
+                <small>Following</small>
+              </span>
+            </div>
           </div>
         </div>
       </section>
@@ -64,101 +105,101 @@ export default function Profile() {
       <section className="profile-section">
         <div className="section-heading">
           <div>
-            <span className="eyebrow">QUICK ACCESS</span>
-            <h2>Your music</h2>
+            <span className="eyebrow">YOUR COLLECTION</span>
+            <h2>Music shortcuts</h2>
           </div>
         </div>
         <div className="profile-shortcuts">
-          <button onClick={() => nav("/liked")}>
-            <span>
-              <FaHeart />
-            </span>
-            <b>Liked Songs</b>
-            <small>{liked.length} tracks</small>
-          </button>
-          <button onClick={() => nav("/history")}>
-            <span>
-              <FaHistory />
-            </span>
-            <b>Recently Played</b>
-            <small>{history.length} tracks</small>
-          </button>
-          <button onClick={() => nav("/playlists")}>
-            <span>
-              <FaList />
-            </span>
-            <b>Playlists</b>
-            <small>{playlists.length} playlists</small>
-          </button>
-          <button onClick={() => nav("/artists")}>
-            <span>
-              <FaUserPlus />
-            </span>
-            <b>Artists</b>
-            <small>{user?.followedArtists?.length || 0} followed</small>
-          </button>
+          {shortcuts.map((item) => (
+            <button
+              className={item.className}
+              key={item.label}
+              onClick={item.action}
+            >
+              <span className="profile-shortcut-icon">{item.icon}</span>
+              <b>{item.label}</b>
+              <small>{item.count}</small>
+              <span className="profile-shortcut-arrow">↗</span>
+            </button>
+          ))}
         </div>
       </section>
 
       <section className="profile-section">
         <div className="section-heading">
           <div>
-            <span className="eyebrow">LISTEN AGAIN</span>
+            <span className="eyebrow">PICK UP WHERE YOU LEFT OFF</span>
             <h2>Recently played</h2>
           </div>
-          {/* <button className="section-link" onClick={() => nav("/history")}>
-            <span>View all</span>
-          </button> */}
-          <span className="section-link" onClick={() => nav("/history")}>View all</span>
+          <button className="section-link" onClick={() => nav("/history")}>
+            View all ↗
+          </button>
         </div>
-
-        <div className="profile-recent-grid">
-          {history.slice(0, 6).map(
-            (row) =>
-              row.song && (
-                <article
-                  className="profile-recent-card"
-                  key={row._id}
-                  onClick={() => playWithId(row.song._id)}
-                >
-                  <img src={mediaUrl(row.song.coverImage)} alt="" />
-                  <div>
-                    <b>{row.song.title}</b>
-                    <span>{row.song.artist?.name}</span>
-                  </div>
-                  <button>
-                    <FaPlay />
-                  </button>
-                </article>
-              ),
-          )}
-        </div>
+        {history.some((row) => row.song) ? (
+          <div className="profile-recent-grid">
+            {history.slice(0, 6).map(
+              (row) =>
+                row.song && (
+                  <article
+                    className="profile-recent-card"
+                    key={row._id}
+                    onClick={() => playWithId(row.song._id)}
+                  >
+                    <img
+                      src={mediaUrl(row.song.coverImage)}
+                      alt={row.song.title || "Song cover"}
+                    />
+                    <div>
+                      <b>{row.song.title}</b>
+                      <span>{row.song.artist?.name || "Unknown artist"}</span>
+                    </div>
+                    <button aria-label={`Play ${row.song.title}`}>
+                      <FaPlay />
+                    </button>
+                  </article>
+                ),
+            )}
+          </div>
+        ) : (
+          <div className="profile-empty-state">
+            <FaHeadphones />
+            <div>
+              <h3>Your listening journey starts here</h3>
+              <p>Play some music and your recent tracks will appear here.</p>
+            </div>
+            <button className="primary-action" onClick={() => nav("/browse")}>
+              Explore music
+            </button>
+          </div>
+        )}
       </section>
 
       <section className="profile-section">
         <div className="section-heading">
           <div>
-            <span className="eyebrow">FOLLOWING</span>
+            <span className="eyebrow">YOUR TASTE</span>
             <h2>Artists you follow</h2>
           </div>
         </div>
         {user?.followedArtists?.length ? (
-          <div className="followed-list">
+          <div className="followed-list profile-followed-list">
             {user.followedArtists.map((a) => (
               <button key={a._id} onClick={() => nav(`/artist/${a._id}`)}>
-                <img src={mediaUrl(a.image)} alt="" />
+                <img src={mediaUrl(a.image)} alt={a.name} />
                 <span>{a.name}</span>
                 <FaUser />
               </button>
             ))}
           </div>
         ) : (
-          <div className="empty-card">
-            <FaUser />
-            <h2>Discover artists</h2>
-            <p>Follow artists to keep them close to your profile.</p>
+          <div className="profile-empty-state">
+            <FaUserPlus />
+            <div>
+              <h3>Find your next favourite artist</h3>
+              <p>Follow artists to keep their music close.</p>
+            </div>
             <button className="primary-action" onClick={() => nav("/artists")}>
-              Browse artists
+              Discover artists
             </button>
           </div>
         )}
