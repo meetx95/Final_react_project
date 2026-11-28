@@ -2,19 +2,26 @@
   "_id": {
     "$oid": "6ae234815edf9cb7b9007c90"
   },
-  "title": "Music to watch boys to",
+  "title": "Music to watch boys to X I wanna be yours",
   "artist": {
-    "$oid": "6ae3735d7c37c90e71c1de8f"
+    "$oid": "6ae3735d7c37c90e71c1de95"
   },
   "genre": "Pop",
   "duration": 210,
   "audioUrl": "/media/songs/song1.mp3",
   "coverImage": "/media/images/song1.jpg",
-  "plays": 0,
+  "plays": 2,
   "updatedAt": {
-    "$date": "2026-11-05T15:55:51.791Z"
+    "$date": "2026-11-09T11:01:54.091Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab9fadbcb6f35e1a9971"
+    },
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
   "play": 0
 },
 {
@@ -29,13 +36,15 @@
   "duration": 234,
   "audioUrl": "/media/songs/song2.mp3",
   "coverImage": "/media/images/song2.jpg",
-  "plays": 0,
+  "plays": 2,
   "updatedAt": {
-    "$date": "2026-11-07T15:35:52.658Z"
+    "$date": "2026-11-28T07:02:39.599Z"
   },
-  "album": {
-    "$oid": "6aec8211a40dc4e3df8d61c5"
-  },
+  "album": [
+    {
+      "$oid": "6b0aab9fadbcb6f35e1a9971"
+    }
+  ],
   "play": 0
 },
 {
@@ -50,11 +59,15 @@
   "duration": 152,
   "audioUrl": "/media/songs/song3.mp3",
   "coverImage": "/media/images/song3.jpg",
-  "plays": 0,
+  "plays": 2,
   "updatedAt": {
-    "$date": "2026-11-01T10:00:06.766Z"
+    "$date": "2026-11-28T07:03:23.478Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab77adbcb6f35e1a996b"
+    }
+  ],
   "play": 0
 },
 {
@@ -69,18 +82,25 @@
   "duration": 170,
   "audioUrl": "/media/songs/song4.mp3",
   "coverImage": "/media/images/song4.jpg",
-  "plays": 0,
+  "plays": 1,
   "updatedAt": {
-    "$date": "2026-11-01T09:47:03.273Z"
+    "$date": "2026-11-28T07:03:52.046Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab9fadbcb6f35e1a9971"
+    },
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
   "play": 0
 },
 {
   "_id": {
     "$oid": "6ae234815edf9cb7b9007c94"
   },
-  "title": "﻿The sexy you is out uh... Push the feeling on x Hotel room",
+  "title": "The sexy you is out uh... Push the feeling on x Hotel room",
   "artist": {
     "$oid": "6ae61b6b97a52730cf5ffdd4"
   },
@@ -88,13 +108,15 @@
   "duration": 190,
   "audioUrl": "/media/songs/song5.mp3",
   "coverImage": "/media/images/song5.jpg",
-  "plays": 0,
+  "plays": 1,
   "updatedAt": {
-    "$date": "2026-11-08T09:56:37.250Z"
+    "$date": "2026-11-28T07:04:30.505Z"
   },
-  "album": {
-    "$oid": "6aef51e6bf2ef5161997ba24"
-  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
   "play": 0
 },
 {
@@ -113,7 +135,14 @@
   "updatedAt": {
     "$date": "2026-11-01T09:50:47.064Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab8dadbcb6f35e1a996f"
+    },
+    {
+      "$oid": "6b0aab9fadbcb6f35e1a9971"
+    }
+  ],
   "play": 0
 },
 {
@@ -132,7 +161,11 @@
   "updatedAt": {
     "$date": "2026-10-30T16:09:11.240Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab8dadbcb6f35e1a996f"
+    }
+  ],
   "play": 0
 },
 {
@@ -151,7 +184,11 @@
   "updatedAt": {
     "$date": "2026-10-30T17:12:55.978Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ],
   "play": 0
 },
 {
@@ -170,7 +207,14 @@
   "updatedAt": {
     "$date": "2026-10-30T17:12:59.325Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    },
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ],
   "play": 0
 },
 {
@@ -189,7 +233,11 @@
   "updatedAt": {
     "$date": "2026-10-29T16:25:01.944Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ],
   "play": 0
 },
 {
@@ -208,7 +256,11 @@
   "updatedAt": {
     "$date": "2026-11-01T10:03:40.965Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ],
   "play": 0
 },
 {
@@ -227,7 +279,14 @@
   "updatedAt": {
     "$date": "2026-11-01T10:06:10.429Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    },
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ],
   "play": 0
 },
 {
@@ -246,7 +305,11 @@
   "updatedAt": {
     "$date": "2026-11-07T16:54:33.180Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab8dadbcb6f35e1a996f"
+    }
+  ],
   "play": 0
 },
 {
@@ -265,7 +328,14 @@
   "updatedAt": {
     "$date": "2026-10-29T16:25:01.944Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab8dadbcb6f35e1a996f"
+    },
+    {
+      "$oid": "6b0aab9fadbcb6f35e1a9971"
+    }
+  ],
   "play": 0
 },
 {
@@ -284,7 +354,11 @@
   "updatedAt": {
     "$date": "2026-10-30T17:12:54.382Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -303,7 +377,11 @@
   "updatedAt": {
     "$date": "2026-11-01T10:14:37.191Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -322,7 +400,11 @@
   "updatedAt": {
     "$date": "2026-11-01T10:17:51.413Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -341,7 +423,11 @@
   "updatedAt": {
     "$date": "2026-11-03T03:49:22.839Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab8dadbcb6f35e1a996f"
+    }
+  ],
   "play": 0
 },
 {
@@ -360,9 +446,11 @@
   "updatedAt": {
     "$date": "2026-11-03T03:52:23.503Z"
   },
-  "album": {
-    "$oid": "6aec8211a40dc4e3df8d61c5"
-  },
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -377,11 +465,18 @@
   "duration": 234,
   "audioUrl": "/media/songs/song20.mp3",
   "coverImage": "/media/images/song20.jpg",
-  "plays": 0,
+  "plays": 1,
   "updatedAt": {
-    "$date": "2026-11-01T09:56:12.941Z"
+    "$date": "2026-11-10T16:29:36.146Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    },
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ],
   "play": 0
 },
 {
@@ -396,11 +491,18 @@
   "duration": 243,
   "audioUrl": "/media/songs/song21.mp3",
   "coverImage": "/media/images/song21.jpg",
-  "plays": 0,
+  "plays": 1,
   "updatedAt": {
-    "$date": "2026-11-01T17:25:17.056Z"
+    "$date": "2026-11-08T17:51:38.816Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    },
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ],
   "play": 0
 },
 {
@@ -415,11 +517,15 @@
   "duration": 228,
   "audioUrl": "/media/songs/song22.mp3",
   "coverImage": "/media/images/song22.jpg",
-  "plays": 0,
+  "plays": 1,
   "updatedAt": {
-    "$date": "2026-11-01T17:22:14.401Z"
+    "$date": "2026-11-08T17:53:17.584Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ],
   "play": 0
 },
 {
@@ -434,11 +540,15 @@
   "duration": 215,
   "audioUrl": "/media/songs/song23.mp3",
   "coverImage": "/media/images/song23.jpg",
-  "plays": 0,
+  "plays": 2,
   "updatedAt": {
-    "$date": "2026-11-01T17:47:29.188Z"
+    "$date": "2026-11-09T10:48:48.447Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab8dadbcb6f35e1a996f"
+    }
+  ],
   "play": 0
 },
 {
@@ -453,11 +563,18 @@
   "duration": 184,
   "audioUrl": "/media/songs/song24.mp3",
   "coverImage": "/media/images/song24.jpg",
-  "plays": 0,
+  "plays": 2,
   "updatedAt": {
-    "$date": "2026-11-01T17:55:01.012Z"
+    "$date": "2026-11-08T17:59:57.599Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    },
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ],
   "play": 0
 },
 {
@@ -476,7 +593,11 @@
   "updatedAt": {
     "$date": "2026-11-07T16:18:20.988Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab8dadbcb6f35e1a996f"
+    }
+  ],
   "play": 0
 },
 {
@@ -495,7 +616,11 @@
   "updatedAt": {
     "$date": "2026-11-01T18:04:36.994Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ],
   "play": 0
 },
 {
@@ -514,7 +639,11 @@
   "updatedAt": {
     "$date": "2026-11-01T18:32:45.175Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab8dadbcb6f35e1a996f"
+    }
+  ],
   "play": 0
 },
 {
@@ -533,7 +662,11 @@
   "updatedAt": {
     "$date": "2026-11-01T18:33:16.814Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab8dadbcb6f35e1a996f"
+    }
+  ],
   "play": 0
 },
 {
@@ -552,7 +685,11 @@
   "updatedAt": {
     "$date": "2026-10-29T16:25:01.944Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab8dadbcb6f35e1a996f"
+    }
+  ],
   "play": 0
 },
 {
@@ -571,7 +708,11 @@
   "updatedAt": {
     "$date": "2026-11-01T18:42:40.099Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ],
   "play": 0
 },
 {
@@ -586,18 +727,22 @@
   "duration": 320,
   "audioUrl": "/media/songs/song31.mp3",
   "coverImage": "/media/images/song31.jpg",
-  "plays": 0,
+  "plays": 2,
   "updatedAt": {
-    "$date": "2026-11-01T18:42:40.099Z"
+    "$date": "2026-11-12T13:45:58.263Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ],
   "play": 0
 },
 {
   "_id": {
     "$oid": "6ae78f40ee1c93c318548f30"
   },
-  "title": "Attention ",
+  "title": "Attention",
   "artist": {
     "$oid": "6ae78873ee1c93c318548f2e"
   },
@@ -609,7 +754,11 @@
   "updatedAt": {
     "$date": "2026-11-01T18:42:40.099Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ],
   "play": 0
 },
 {
@@ -628,9 +777,11 @@
   "updatedAt": {
     "$date": "2026-11-02T17:08:12.800Z"
   },
-  "album": {
-    "$oid": "6aec8211a40dc4e3df8d61c5"
-  },
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -649,9 +800,11 @@
   "updatedAt": {
     "$date": "2026-11-07T16:17:59.749Z"
   },
-  "album": {
-    "$oid": "6aec8211a40dc4e3df8d61c5"
-  },
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -666,13 +819,15 @@
   "duration": 234,
   "audioUrl": "/media/songs/song35.mp3",
   "coverImage": "/media/images/song35.jpg",
-  "plays": 0,
+  "plays": 1,
   "updatedAt": {
-    "$date": "2026-11-02T17:08:23.609Z"
+    "$date": "2026-11-19T06:07:38.072Z"
   },
-  "album": {
-    "$oid": "6aec8211a40dc4e3df8d61c5"
-  },
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -691,9 +846,11 @@
   "updatedAt": {
     "$date": "2026-11-02T16:52:07.502Z"
   },
-  "album": {
-    "$oid": "6aec8211a40dc4e3df8d61c5"
-  },
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -712,9 +869,11 @@
   "updatedAt": {
     "$date": "2026-11-02T16:52:09.959Z"
   },
-  "album": {
-    "$oid": "6aec8211a40dc4e3df8d61c5"
-  },
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -733,9 +892,11 @@
   "updatedAt": {
     "$date": "2026-11-02T16:54:18.990Z"
   },
-  "album": {
-    "$oid": "6aec8211a40dc4e3df8d61c5"
-  },
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -754,9 +915,11 @@
   "updatedAt": {
     "$date": "2026-11-08T10:01:54.419Z"
   },
-  "album": {
-    "$oid": "6aec8211a40dc4e3df8d61c5"
-  },
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -775,9 +938,11 @@
   "updatedAt": {
     "$date": "2026-11-02T17:04:39.332Z"
   },
-  "album": {
-    "$oid": "6aec8211a40dc4e3df8d61c5"
-  },
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -796,9 +961,11 @@
   "updatedAt": {
     "$date": "2026-11-03T03:48:24.621Z"
   },
-  "album": {
-    "$oid": "6aec8211a40dc4e3df8d61c5"
-  },
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -817,7 +984,11 @@
   "updatedAt": {
     "$date": "2026-11-07T16:18:13.849Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -832,11 +1003,15 @@
   "duration": 351,
   "audioUrl": "/media/songs/song43.mp3",
   "coverImage": "/media/images/song43.jpg",
-  "plays": 0,
+  "plays": 2,
   "updatedAt": {
-    "$date": "2026-10-30T17:12:54.382Z"
+    "$date": "2026-11-12T13:45:56.796Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -855,7 +1030,11 @@
   "updatedAt": {
     "$date": "2026-11-08T10:02:40.540Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ],
   "play": 0
 },
 {
@@ -874,7 +1053,11 @@
   "updatedAt": {
     "$date": "2026-10-30T17:12:54.382Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -893,7 +1076,11 @@
   "updatedAt": {
     "$date": "2026-10-30T17:12:54.382Z"
   },
-  "album": null,
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
   "play": 0
 },
 {
@@ -912,9 +1099,11 @@
   "updatedAt": {
     "$date": "2026-11-08T09:57:17.385Z"
   },
-  "album": {
-    "$oid": "6aef51e6bf2ef5161997ba24"
-  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
   "play": 0
 },
 {
@@ -929,10 +1118,1436 @@
   "duration": 351,
   "audioUrl": "/media/songs/song48.mp3",
   "coverImage": "/media/images/song48.jpg",
+  "plays": 1,
+  "updatedAt": {
+    "$date": "2026-11-28T07:05:51.741Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af070ad93884c1883fd64f7"
+  },
+  "title": "Die with a smile",
+  "artist": {
+    "$oid": "6af02d709b610ba9e3660d47"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song49.mp3",
+  "coverImage": "/media/images/song49.jpg",
+  "plays": 1,
+  "updatedAt": {
+    "$date": "2026-11-08T18:01:07.344Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af0733493884c1883fd64fb"
+  },
+  "title": "Bullseye",
+  "artist": {
+    "$oid": "6af1a89e8fec6802c54c5808"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song50.mp3",
+  "coverImage": "/media/images/song50.jpg",
+  "plays": 4,
+  "updatedAt": {
+    "$date": "2026-11-08T18:05:19.927Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af0738893884c1883fd64fc"
+  },
+  "title": "Call Me Girl",
+  "artist": {
+    "$oid": "6af071ed93884c1883fd64fa"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song51.mp3",
+  "coverImage": "/media/images/song51.jpg",
+  "plays": 2,
+  "updatedAt": {
+    "$date": "2026-11-12T13:45:55.022Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af073cf93884c1883fd64fd"
+  },
+  "title": "Corazón",
+  "artist": {
+    "$oid": "6af071ed93884c1883fd64fa"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song52.mp3",
+  "coverImage": "/media/images/song52.jpg",
+  "plays": 3,
+  "updatedAt": {
+    "$date": "2026-11-08T18:13:10.074Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af08e3e25b36325097d6610"
+  },
+  "title": "Forget my ex",
+  "artist": {
+    "$oid": "6af071ed93884c1883fd64fa"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song53.mp3",
+  "coverImage": "/media/images/song53.jpg",
+  "plays": 2,
+  "updatedAt": {
+    "$date": "2026-11-08T18:15:38.454Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af08efc25b36325097d6611"
+  },
+  "title": "Racklove",
+  "artist": {
+    "$oid": "6af071ed93884c1883fd64fa"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song54.mp3",
+  "coverImage": "/media/images/song54.jpg",
+  "plays": 2,
+  "updatedAt": {
+    "$date": "2026-11-08T18:17:39.480Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af08f2525b36325097d6612"
+  },
+  "title": "Lane Switch",
+  "artist": {
+    "$oid": "6af071ed93884c1883fd64fa"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song55.mp3",
+  "coverImage": "/media/images/song55.jpg",
+  "plays": 1,
+  "updatedAt": {
+    "$date": "2026-11-08T15:05:56.102Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af0907525b36325097d6613"
+  },
+  "title": "Poster boys",
+  "artist": {
+    "$oid": "6af071ed93884c1883fd64fa"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song56.mp3",
+  "coverImage": "/media/images/song56.jpg",
+  "plays": 1,
+  "updatedAt": {
+    "$date": "2026-11-12T13:25:13.738Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af090ce25b36325097d6615"
+  },
+  "title": "Creepin",
+  "artist": {
+    "$oid": "6ae3735d7c37c90e71c1de93"
+  },
+  "genre": "Synth-Pop",
+  "duration": 234,
+  "audioUrl": "/media/songs/song57.mp3",
+  "coverImage": "/media/images/song57.jpg",
+  "plays": 1,
+  "updatedAt": {
+    "$date": "2026-11-08T17:49:11.855Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af0914b25b36325097d6616"
+  },
+  "title": "Observer",
+  "artist": {
+    "$oid": "6af071ed93884c1883fd64fa"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song58.mp3",
+  "coverImage": "/media/images/song58.jpg",
+  "plays": 3,
+  "updatedAt": {
+    "$date": "2026-11-13T13:26:48.448Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af0917225b36325097d6617"
+  },
+  "title": "No Martyr",
+  "artist": {
+    "$oid": "6af071ed93884c1883fd64fa"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song59.mp3",
+  "coverImage": "/media/images/song59.jpg",
+  "plays": 1,
+  "updatedAt": {
+    "$date": "2026-11-09T10:22:09.272Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af091e425b36325097d6618"
+  },
+  "title": "Confidence",
+  "artist": {
+    "$oid": "6ae77d68ee1c93c318548f2a"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song60.mp3",
+  "coverImage": "/media/images/song60.jpg",
+  "plays": 1,
+  "updatedAt": {
+    "$date": "2026-11-08T15:14:49.152Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af0937f25b36325097d6619"
+  },
+  "title": "FRIENDS",
+  "artist": {
+    "$oid": "6ae77d68ee1c93c318548f2a"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song61.mp3",
+  "coverImage": "/media/images/song61.jpg",
+  "plays": 3,
+  "updatedAt": {
+    "$date": "2026-11-12T13:45:40.566Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af093e825b36325097d661a"
+  },
+  "title": "Cheri Cheri Lady",
+  "artist": {
+    "$oid": "6ae77d68ee1c93c318548f2a"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song62.mp3",
+  "coverImage": "/media/images/song62.jpg",
+  "plays": 1,
+  "updatedAt": {
+    "$date": "2026-11-08T15:14:49.152Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af0943225b36325097d661b"
+  },
+  "title": "Breathe",
+  "artist": {
+    "$oid": "6ae77d68ee1c93c318548f2a"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song63.mp3",
+  "coverImage": "/media/images/song63.jpg",
+  "plays": 1,
+  "updatedAt": {
+    "$date": "2026-11-08T15:14:49.152Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af0946e25b36325097d661c"
+  },
+  "title": "Killshot",
+  "artist": {
+    "$oid": "6ae77d68ee1c93c318548f2a"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song64.mp3",
+  "coverImage": "/media/images/song64.jpg",
+  "plays": 4,
+  "updatedAt": {
+    "$date": "2026-11-19T06:08:04.744Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af0950125b36325097d661d"
+  },
+  "title": "Say my name",
+  "artist": {
+    "$oid": "6ae61f3097a52730cf5ffdd7"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song65.mp3",
+  "coverImage": "/media/images/song65.jpg",
+  "plays": 1,
+  "updatedAt": {
+    "$date": "2026-11-08T15:14:49.152Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af095ec25b36325097d661e"
+  },
+  "title": "KU LO SA",
+  "artist": {
+    "$oid": "6ae61f3097a52730cf5ffdd7"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song66.mp3",
+  "coverImage": "/media/images/song66.jpg",
+  "plays": 1,
+  "updatedAt": {
+    "$date": "2026-11-08T15:14:49.152Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af0973d25b36325097d661f"
+  },
+  "title": "Don't HMU",
+  "artist": {
+    "$oid": "6af071ed93884c1883fd64fa"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song67.mp3",
+  "coverImage": "/media/images/song67.jpg",
+  "plays": 1,
+  "updatedAt": {
+    "$date": "2026-11-08T15:05:56.102Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af0979925b36325097d6620"
+  },
+  "title": "Embrace",
+  "artist": {
+    "$oid": "6ae77beaee1c93c318548f29"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song68.mp3",
+  "coverImage": "/media/images/song68.jpg",
+  "plays": 1,
+  "updatedAt": {
+    "$date": "2026-11-08T15:05:56.102Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af097c925b36325097d6621"
+  },
+  "title": "Dark Beach",
+  "artist": {
+    "$oid": "6ae77beaee1c93c318548f29"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song69.mp3",
+  "coverImage": "/media/images/song69.jpg",
+  "plays": 2,
+  "updatedAt": {
+    "$date": "2026-11-10T16:26:41.535Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af0982825b36325097d6622"
+  },
+  "title": "Iris",
+  "artist": {
+    "$oid": "6ae77beaee1c93c318548f29"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song70.mp3",
+  "coverImage": "/media/images/song70.jpg",
+  "plays": 2,
+  "updatedAt": {
+    "$date": "2026-11-15T05:03:47.942Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af099a025b36325097d6624"
+  },
+  "title": "505",
+  "artist": {
+    "$oid": "6af0992325b36325097d6623"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song71.mp3",
+  "coverImage": "/media/images/song71.jpg",
+  "plays": 4,
+  "updatedAt": {
+    "$date": "2026-11-15T12:18:58.288Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af099f725b36325097d6625"
+  },
+  "title": "A.B.S.Chanel",
+  "artist": {
+    "$oid": "6af0992325b36325097d6623"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song72.mp3",
+  "coverImage": "/media/images/song72.jpg",
+  "plays": 2,
+  "updatedAt": {
+    "$date": "2026-11-08T17:26:25.422Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af0b2bf25b36325097d6626"
+  },
+  "title": "Bloody Mary",
+  "artist": {
+    "$oid": "6af02d709b610ba9e3660d47"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song73.mp3",
+  "coverImage": "/media/images/song73.jpg",
+  "plays": 2,
+  "updatedAt": {
+    "$date": "2026-11-08T17:35:49.743Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af19ee48fec6802c54c57ee"
+  },
+  "title": "High In Low Places",
+  "artist": {
+    "$oid": "6af0992325b36325097d6623"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song74.mp3",
+  "coverImage": "/media/images/song74.jpg",
+  "plays": 4,
+  "updatedAt": {
+    "$date": "2026-11-09T10:24:54.440Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af1a0718fec6802c54c57f2"
+  },
+  "title": "FYAAF",
+  "artist": {
+    "$oid": "6af19fe38fec6802c54c57f1"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song75.mp3",
+  "coverImage": "/media/images/song75.jpg",
+  "plays": 5,
+  "updatedAt": {
+    "$date": "2026-11-09T10:30:11.967Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af1a1188fec6802c54c57f3"
+  },
+  "title": "Paparazzi",
+  "artist": {
+    "$oid": "6af02d709b610ba9e3660d47"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song76.mp3",
+  "coverImage": "/media/images/song76.jpg",
+  "plays": 6,
+  "updatedAt": {
+    "$date": "2026-11-09T10:32:07.526Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af1a1738fec6802c54c57f4"
+  },
+  "title": "Cowboy",
+  "artist": {
+    "$oid": "6af19fe38fec6802c54c57f1"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song77.mp3",
+  "coverImage": "/media/images/song77.jpg",
+  "plays": 6,
+  "updatedAt": {
+    "$date": "2026-11-09T10:33:28.605Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af1a1a48fec6802c54c57f5"
+  },
+  "title": "Pricey",
+  "artist": {
+    "$oid": "6af19fe38fec6802c54c57f1"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song78.mp3",
+  "coverImage": "/media/images/song78.jpg",
+  "plays": 7,
+  "updatedAt": {
+    "$date": "2026-11-09T10:34:33.591Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af1a2b88fec6802c54c57fa"
+  },
+  "title": "Perfect",
+  "artist": {
+    "$oid": "6af1a2148fec6802c54c57f6"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song79.mp3",
+  "coverImage": "/media/images/song79.jpg",
+  "plays": 9,
+  "updatedAt": {
+    "$date": "2026-11-19T06:07:58.362Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af1a3108fec6802c54c57fb"
+  },
+  "title": "Shape of You",
+  "artist": {
+    "$oid": "6af1a2148fec6802c54c57f6"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song80.mp3",
+  "coverImage": "/media/images/song80.jpg",
+  "plays": 9,
+  "updatedAt": {
+    "$date": "2026-11-09T10:43:04.426Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af1a3558fec6802c54c57fc"
+  },
+  "title": "Bad Habits",
+  "artist": {
+    "$oid": "6af1a2148fec6802c54c57f6"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song81.mp3",
+  "coverImage": "/media/images/song81.jpg",
+  "plays": 9,
+  "updatedAt": {
+    "$date": "2026-11-09T10:44:11.842Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af1a3f68fec6802c54c57fd"
+  },
+  "title": "Homage",
+  "artist": {
+    "$oid": "6af1a2148fec6802c54c57f6"
+  },
+  "genre": "Hip-Hop",
+  "duration": 351,
+  "audioUrl": "/media/songs/song82.mp3",
+  "coverImage": "/media/images/song82.jpg",
+  "plays": 9,
+  "updatedAt": {
+    "$date": "2026-11-09T10:44:15.892Z"
+  },
+  "album": [
+    {
+      "$oid": "6aef51e6bf2ef5161997ba24"
+    }
+  ],
+  "play": 0
+},
+{
+  "_id": {
+    "$oid": "6af1a4668fec6802c54c57fe"
+  },
+  "title": "Salvatore",
+  "artist": {
+    "$oid": "6ae3735d7c37c90e71c1de8f"
+  },
+  "genre": "Pop",
+  "duration": 210,
+  "audioUrl": "/media/songs/song83.mp3",
+  "coverImage": "/media/images/song83.jpg",
+  "plays": 2,
+  "updatedAt": {
+    "$date": "2026-11-09T10:47:47.720Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af1a5058fec6802c54c57ff"
+  },
+  "title": "Headlock",
+  "artist": {
+    "$oid": "6ae3735d7c37c90e71c1de8f"
+  },
+  "genre": "Pop",
+  "duration": 210,
+  "audioUrl": "/media/songs/song84.mp3",
+  "coverImage": "/media/images/song84.jpg",
+  "plays": 2,
+  "updatedAt": {
+    "$date": "2026-11-09T10:48:42.043Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab8dadbcb6f35e1a996f"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af1a56c8fec6802c54c5800"
+  },
+  "title": "Shake it to the max",
+  "artist": {
+    "$oid": "6ae3735d7c37c90e71c1de8f"
+  },
+  "genre": "Pop",
+  "duration": 210,
+  "audioUrl": "/media/songs/song85.mp3",
+  "coverImage": "/media/images/song85.jpg",
+  "plays": 2,
+  "updatedAt": {
+    "$date": "2026-11-09T10:48:42.043Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    },
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af1a6008fec6802c54c5801"
+  },
+  "title": "Moonlight",
+  "artist": {
+    "$oid": "6ae77e31ee1c93c318548f2b"
+  },
+  "genre": "Pop",
+  "duration": 210,
+  "audioUrl": "/media/songs/song86.mp3",
+  "coverImage": "/media/images/song86.jpg",
+  "plays": 3,
+  "updatedAt": {
+    "$date": "2026-11-09T10:53:18.384Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af1a6478fec6802c54c5802"
+  },
+  "title": "Harleys In Hawaii",
+  "artist": {
+    "$oid": "6ae77e31ee1c93c318548f2b"
+  },
+  "genre": "Pop",
+  "duration": 210,
+  "audioUrl": "/media/songs/song87.mp3",
+  "coverImage": "/media/images/song87.jpg",
+  "plays": 4,
+  "updatedAt": {
+    "$date": "2026-11-09T10:54:04.780Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af1a67e8fec6802c54c5803"
+  },
+  "title": "Gimme more",
+  "artist": {
+    "$oid": "6ae77e31ee1c93c318548f2b"
+  },
+  "genre": "Pop",
+  "duration": 210,
+  "audioUrl": "/media/songs/song88.mp3",
+  "coverImage": "/media/images/song88.jpg",
+  "plays": 6,
+  "updatedAt": {
+    "$date": "2026-11-13T14:44:47.726Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af1a6c68fec6802c54c5804"
+  },
+  "title": "Strangers",
+  "artist": {
+    "$oid": "6ae77e31ee1c93c318548f2b"
+  },
+  "genre": "Pop",
+  "duration": 210,
+  "audioUrl": "/media/songs/song89.mp3",
+  "coverImage": "/media/images/song89.jpg",
+  "plays": 6,
+  "updatedAt": {
+    "$date": "2026-11-09T10:56:11.683Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab8dadbcb6f35e1a996f"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af1a71d8fec6802c54c5805"
+  },
+  "title": "500lbs",
+  "artist": {
+    "$oid": "6ae7141b4aa5d74f7332d192"
+  },
+  "genre": "Pop",
+  "duration": 210,
+  "audioUrl": "/media/songs/song90.mp3",
+  "coverImage": "/media/images/song90.jpg",
+  "plays": 7,
+  "updatedAt": {
+    "$date": "2026-11-09T10:57:57.447Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af1a75d8fec6802c54c5806"
+  },
+  "title": "Ransom",
+  "artist": {
+    "$oid": "6ae7141b4aa5d74f7332d192"
+  },
+  "genre": "Pop",
+  "duration": 210,
+  "audioUrl": "/media/songs/song91.mp3",
+  "coverImage": "/media/images/song91.jpg",
+  "plays": 9,
+  "updatedAt": {
+    "$date": "2026-11-10T16:29:30.312Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af1a7b58fec6802c54c5807"
+  },
+  "title": "Own Paradise",
+  "artist": {
+    "$oid": "6ae7141b4aa5d74f7332d192"
+  },
+  "genre": "Pop",
+  "duration": 210,
+  "audioUrl": "/media/songs/song92.mp3",
+  "coverImage": "/media/images/song92.jpg",
+  "plays": 9,
+  "updatedAt": {
+    "$date": "2026-11-09T11:00:14.094Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab8dadbcb6f35e1a996f"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af1a8e58fec6802c54c5809"
+  },
+  "title": "HOTLINE",
+  "artist": {
+    "$oid": "6af1a89e8fec6802c54c5808"
+  },
+  "genre": "Pop",
+  "duration": 210,
+  "audioUrl": "/media/songs/song93.mp3",
+  "coverImage": "/media/images/song93.jpg",
+  "plays": 9,
+  "updatedAt": {
+    "$date": "2026-11-09T11:00:14.094Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    },
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af1a90b8fec6802c54c580a"
+  },
+  "title": "DIVA",
+  "artist": {
+    "$oid": "6af1a89e8fec6802c54c5808"
+  },
+  "genre": "Pop",
+  "duration": 210,
+  "audioUrl": "/media/songs/song94.mp3",
+  "coverImage": "/media/images/song94.jpg",
+  "plays": 9,
+  "updatedAt": {
+    "$date": "2026-11-09T11:00:14.094Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    },
+    {
+      "$oid": "6b0aab82adbcb6f35e1a996d"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af1a9618fec6802c54c580b"
+  },
+  "title": "idfc",
+  "artist": {
+    "$oid": "6af1a89e8fec6802c54c5808"
+  },
+  "genre": "Pop",
+  "duration": 210,
+  "audioUrl": "/media/songs/song95.mp3",
+  "coverImage": "/media/images/song95.jpg",
+  "plays": 9,
+  "updatedAt": {
+    "$date": "2026-11-09T11:00:14.094Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab8dadbcb6f35e1a996f"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6af1a98b8fec6802c54c580c"
+  },
+  "title": "Sex, Drugs & Etc",
+  "artist": {
+    "$oid": "6af1a89e8fec6802c54c5808"
+  },
+  "genre": "Pop",
+  "duration": 210,
+  "audioUrl": "/media/songs/song96.mp3",
+  "coverImage": "/media/images/song96.jpg",
+  "plays": 10,
+  "updatedAt": {
+    "$date": "2026-11-19T06:07:40.370Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab8dadbcb6f35e1a996f"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0a9835adbcb6f35e1a994f"
+  },
+  "title": "Maula Mere Maula",
+  "artist": {
+    "$oid": "6b0a9765adbcb6f35e1a994e"
+  },
+  "genre": "Sufi",
+  "duration": 346,
+  "audioUrl": "/media/songs/song97.mp3",
+  "coverImage": "/media/images/song97.jpg",
   "plays": 0,
   "updatedAt": {
-    "$date": "2026-11-08T10:03:59.789Z"
+    "$date": "2026-11-28T08:55:00.000Z"
   },
-  "album": null,
-  "play": 0
+  "album": [
+    {
+      "$oid": "6b0aab77adbcb6f35e1a996b"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0a9b69adbcb6f35e1a9954"
+  },
+  "title": "Tose Naina Lage",
+  "artist": {
+    "$oid": "6b0a9765adbcb6f35e1a994e"
+  },
+  "genre": "Sufi",
+  "duration": 346,
+  "audioUrl": "/media/songs/song98.mp3",
+  "coverImage": "/media/images/song98.jpg",
+  "plays": 0,
+  "updatedAt": {
+    "$date": "2026-11-28T08:55:00.000Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab77adbcb6f35e1a996b"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0a9cb0adbcb6f35e1a9956"
+  },
+  "title": "Brown Rang",
+  "artist": {
+    "$oid": "6b0a9c23adbcb6f35e1a9955"
+  },
+  "genre": "Hip-Hop",
+  "duration": 231,
+  "audioUrl": "/media/songs/song99.mp3",
+  "coverImage": "/media/images/song99.jpg",
+  "plays": 0,
+  "updatedAt": {
+    "$date": "2026-11-28T08:55:00.000Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab77adbcb6f35e1a996b"
+    },
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0a9cf1adbcb6f35e1a9958"
+  },
+  "title": "Blue Eyes",
+  "artist": {
+    "$oid": "6b0a9c23adbcb6f35e1a9955"
+  },
+  "genre": "Hip-Hop",
+  "duration": 220,
+  "audioUrl": "/media/songs/song100.mp3",
+  "coverImage": "/media/images/song100.jpg",
+  "plays": 0,
+  "updatedAt": {
+    "$date": "2026-11-28T08:55:00.000Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab77adbcb6f35e1a996b"
+    },
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0a9cf8adbcb6f35e1a995a"
+  },
+  "title": "Desi Kalakaar",
+  "artist": {
+    "$oid": "6b0a9c23adbcb6f35e1a9955"
+  },
+  "genre": "Hip-Hop",
+  "duration": 240,
+  "audioUrl": "/media/songs/song101.mp3",
+  "coverImage": "/media/images/song101.jpg",
+  "plays": 0,
+  "updatedAt": {
+    "$date": "2026-11-28T08:55:00.000Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab77adbcb6f35e1a996b"
+    },
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0a9d03adbcb6f35e1a995c"
+  },
+  "title": "Love Dose",
+  "artist": {
+    "$oid": "6b0a9c23adbcb6f35e1a9955"
+  },
+  "genre": "Hip-Hop",
+  "duration": 235,
+  "audioUrl": "/media/songs/song102.mp3",
+  "coverImage": "/media/images/song102.jpg",
+  "plays": 0,
+  "updatedAt": {
+    "$date": "2026-11-28T08:55:00.000Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab77adbcb6f35e1a996b"
+    },
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0a9d36adbcb6f35e1a9962"
+  },
+  "title": "High Heels",
+  "artist": {
+    "$oid": "6b0a9c23adbcb6f35e1a9955"
+  },
+  "genre": "Hip-Hop",
+  "duration": 230,
+  "audioUrl": "/media/songs/song103.mp3",
+  "coverImage": "/media/images/song103.jpg",
+  "plays": 0,
+  "updatedAt": {
+    "$date": "2026-11-28T08:55:00.000Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab77adbcb6f35e1a996b"
+    },
+    {
+      "$oid": "6b0aaba9adbcb6f35e1a9973"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0aa203adbcb6f35e1a9963"
+  },
+  "title": "Ishq-E-Jaan",
+  "artist": {
+    "$oid": "6b0aa2c6adbcb6f35e1a9964"
+  },
+  "genre": "Romantic",
+  "duration": 346,
+  "audioUrl": "/media/songs/song104.mp3",
+  "coverImage": "/media/images/song104.jpg",
+  "plays": 0,
+  "updatedAt": {
+    "$date": "2026-11-28T08:55:00.000Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab77adbcb6f35e1a996b"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0aa422adbcb6f35e1a9965"
+  },
+  "title": "Zaroori Tha",
+  "artist": {
+    "$oid": "6b0aa2c6adbcb6f35e1a9964"
+  },
+  "genre": "Sufi",
+  "duration": 298,
+  "audioUrl": "/media/songs/song105.mp3",
+  "coverImage": "/media/images/song105.jpg",
+  "plays": 0,
+  "updatedAt": {
+    "$date": "2026-11-28T08:55:00.000Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab77adbcb6f35e1a996b"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0aa562adbcb6f35e1a9966"
+  },
+  "title": "Isq Risk",
+  "artist": {
+    "$oid": "6b0aa2c6adbcb6f35e1a9964"
+  },
+  "genre": "Romantic",
+  "duration": 245,
+  "audioUrl": "/media/songs/song106.mp3",
+  "coverImage": "/media/images/song106.jpg",
+  "plays": 0,
+  "updatedAt": {
+    "$date": "2026-11-28T08:55:00.000Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab77adbcb6f35e1a996b"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0aa5eaadbcb6f35e1a9967"
+  },
+  "title": "Dil To Bachcha Hai Ji",
+  "artist": {
+    "$oid": "6b0aa2c6adbcb6f35e1a9964"
+  },
+  "genre": "Romantic",
+  "duration": 304,
+  "audioUrl": "/media/songs/song107.mp3",
+  "coverImage": "/media/images/song107.jpg",
+  "plays": 0,
+  "updatedAt": {
+    "$date": "2026-11-28T08:55:00.000Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab77adbcb6f35e1a996b"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0aa664adbcb6f35e1a9968"
+  },
+  "title": "Halka Halka",
+  "artist": {
+    "$oid": "6b0aa2c6adbcb6f35e1a9964"
+  },
+  "genre": "Sufi",
+  "duration": 300,
+  "audioUrl": "/media/songs/song108.mp3",
+  "coverImage": "/media/images/song108.jpg",
+  "plays": 0,
+  "updatedAt": {
+    "$date": "2026-11-28T08:55:00.000Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab77adbcb6f35e1a996b"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0aa894adbcb6f35e1a9969"
+  },
+  "title": "Rishte Naate",
+  "artist": {
+    "$oid": "6b0aa2c6adbcb6f35e1a9964"
+  },
+  "genre": "Romantic",
+  "duration": 285,
+  "audioUrl": "/media/songs/song109.mp3",
+  "coverImage": "/media/images/song109.jpg",
+  "plays": 0,
+  "updatedAt": {
+    "$date": "2026-11-28T08:55:00.000Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab77adbcb6f35e1a996b"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6b0aa95dadbcb6f35e1a996a"
+  },
+  "title": "Gale lag ja",
+  "artist": {
+    "$oid": "6b0aa2c6adbcb6f35e1a9964"
+  },
+  "genre": "Romantic",
+  "duration": 285,
+  "audioUrl": "/media/songs/song110.mp3",
+  "coverImage": "/media/images/song110.jpg",
+  "plays": 0,
+  "updatedAt": {
+    "$date": "2026-11-28T08:55:00.000Z"
+  },
+  "album": [
+    {
+      "$oid": "6b0aab77adbcb6f35e1a996b"
+    }
+  ]
 }]

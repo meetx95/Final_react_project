@@ -96,6 +96,15 @@ ID: 6af1a2148fec6802c54c57f6
 Name: Icey AK
 ID: 6af1a89e8fec6802c54c5808
 ----------------------------------------------------------------
+Name: Roop Kumar Rathod
+ID: 6b0a9765adbcb6f35e1a994e
+----------------------------------------------------------------
+Name: Yo Yo Honey Singh
+ID: 6b0a9c23adbcb6f35e1a9955
+----------------------------------------------------------------
+Name: Rahat Fateh Ali Khan
+ID: 6b0aa2c6adbcb6f35e1a9964
+----------------------------------------------------------------
  
 ALBUMS (12)
 ========================================================================================
@@ -104,48 +113,24 @@ Title: Anime Memories
 ID: 6aef51e6bf2ef5161997ba24
 Artist: None
 ----------------------------------------------------------------
-Title: Psychedelic Dreams
-ID: 6aef51e6bf2ef5161997ba25
-Artist: Tame Impala [ID: 6ae61ffb97a52730cf5ffdd8]
-----------------------------------------------------------------
-Title: Softcore
-ID: 6aef51e6bf2ef5161997ba26
+Title: Hindi Mix
+ID: 6b0aab77adbcb6f35e1a996b
 Artist: None
 ----------------------------------------------------------------
-Title: Midnight Phonk
-ID: 6aef51e6bf2ef5161997ba27
+Title: International Mix
+ID: 6b0aab82adbcb6f35e1a996d
 Artist: None
 ----------------------------------------------------------------
-Title: Electro Nights
-ID: 6aef51e6bf2ef5161997ba28
+Title: Late Night Vibes
+ID: 6b0aab8dadbcb6f35e1a996f
 Artist: None
 ----------------------------------------------------------------
-Title: Memoriesv Mix
-ID: 6aef51e6bf2ef5161997ba29
+Title: Break Diaries
+ID: 6b0aab9fadbcb6f35e1a9971
 Artist: None
 ----------------------------------------------------------------
-Title: Neon Dreams
-ID: 6aef51e6bf2ef5161997ba2a
-Artist: None
-----------------------------------------------------------------
-Title: Indie Universe
-ID: 6aef51e6bf2ef5161997ba2b
-Artist: None
-----------------------------------------------------------------
-Title: Lo-Fi Station
-ID: 6aef51e6bf2ef5161997ba2c
-Artist: None
-----------------------------------------------------------------
-Title: Dark Academia
-ID: 6aef51e6bf2ef5161997ba2d
-Artist: None
-----------------------------------------------------------------
-Title: Eternal Melodies
-ID: 6aef51e6bf2ef5161997ba2e
-Artist: None
-----------------------------------------------------------------
-Title: Lost in the 80s
-ID: 6aef51e6bf2ef5161997ba2f
+Title: Trending Beats
+ID: 6b0aaba9adbcb6f35e1a9973
 Artist: None
 ----------------------------------------------------------------
 

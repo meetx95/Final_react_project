@@ -8,10 +8,10 @@
   "createdAt": {
     "$date": "2026-10-29T16:25:01.873Z"
   },
-  "followers": 1,
+  "followers": 2,
   "image": "/media/images/artist/artist1.jpg",
   "updatedAt": {
-    "$date": "2026-10-30T16:12:01.837Z"
+    "$date": "2026-11-09T10:47:45.181Z"
   }
 },
 {
@@ -232,10 +232,10 @@
   "createdAt": {
     "$date": "2026-10-29T16:25:01.918Z"
   },
-  "followers": 0,
+  "followers": 1,
   "image": "/media/images/artist/artist15.jpg",
   "updatedAt": {
-    "$date": "2026-10-30T14:12:39.508Z"
+    "$date": "2026-11-09T10:57:52.546Z"
   }
 },
 {
@@ -344,10 +344,10 @@
   "createdAt": {
     "$date": "2026-10-29T16:25:01.918Z"
   },
-  "followers": 0,
+  "followers": 2,
   "image": "/media/images/artist/artist22.jpg",
   "updatedAt": {
-    "$date": "2026-10-30T14:12:39.508Z"
+    "$date": "2026-11-12T14:25:53.929Z"
   }
 },
 {
@@ -412,5 +412,133 @@
   "image": "/media/images/artist/artist26.jpg",
   "updatedAt": {
     "$date": "2026-11-01T19:12:30.691Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6af071ed93884c1883fd64fa"
+  },
+  "name": "Rarin",
+  "__v": 0,
+  "bio": "",
+  "createdAt": {
+    "$date": "2026-10-29T16:25:01.918Z"
+  },
+  "followers": 1,
+  "image": "/media/images/artist/artist27.jpg",
+  "updatedAt": {
+    "$date": "2026-11-08T17:52:59.443Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6af0992325b36325097d6623"
+  },
+  "name": "Laranesoul",
+  "__v": 0,
+  "bio": "",
+  "createdAt": {
+    "$date": "2026-10-29T16:25:01.918Z"
+  },
+  "followers": 1,
+  "image": "/media/images/artist/artist28.jpg",
+  "updatedAt": {
+    "$date": "2026-11-09T10:20:35.160Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6af19fe38fec6802c54c57f1"
+  },
+  "name": "Kam Prada",
+  "__v": 0,
+  "bio": "",
+  "createdAt": {
+    "$date": "2026-10-29T16:25:01.918Z"
+  },
+  "followers": 1,
+  "image": "/media/images/artist/artist29.jpg",
+  "updatedAt": {
+    "$date": "2026-11-12T14:19:10.835Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6af1a2148fec6802c54c57f6"
+  },
+  "name": "ED Shreeran",
+  "__v": 0,
+  "bio": "",
+  "createdAt": {
+    "$date": "2026-10-29T16:25:01.918Z"
+  },
+  "followers": 1,
+  "image": "/media/images/artist/artist30.jpg",
+  "updatedAt": {
+    "$date": "2026-11-12T14:20:54.426Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6af1a89e8fec6802c54c5808"
+  },
+  "name": "Icey AK",
+  "__v": 0,
+  "bio": "",
+  "createdAt": {
+    "$date": "2026-10-29T16:25:01.918Z"
+  },
+  "followers": 1,
+  "image": "/media/images/artist/artist31.jpg",
+  "updatedAt": {
+    "$date": "2026-11-09T10:20:35.160Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0a9765adbcb6f35e1a994e"
+  },
+  "name": "Roop Kumar Rathod",
+  "__v": 0,
+  "bio": "Indian playback singer and music composer known for his soulful vocals.",
+  "createdAt": {
+    "$date": "2026-10-29T16:25:01.918Z"
+  },
+  "followers": 0,
+  "image": "/media/images/artist/artist32.jpg",
+  "updatedAt": {
+    "$date": "2026-11-09T10:20:35.160Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0a9c23adbcb6f35e1a9955"
+  },
+  "name": "Yo Yo Honey Singh",
+  "__v": 0,
+  "bio": "Indian rapper, singer, music producer and composer.",
+  "createdAt": {
+    "$date": "2026-10-29T16:25:01.918Z"
+  },
+  "followers": 0,
+  "image": "/media/images/artist/artist33.jpg",
+  "updatedAt": {
+    "$date": "2026-11-28T08:55:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0aa2c6adbcb6f35e1a9964"
+  },
+  "name": "Rahat Fateh Ali Khan",
+  "__v": 0,
+  "bio": "Pakistani singer known for Qawwali, Sufi music and playback singing.",
+  "createdAt": {
+    "$date": "2026-10-29T16:25:01.918Z"
+  },
+  "followers": 0,
+  "image": "/media/images/artist/artist34.jpg",
+  "updatedAt": {
+    "$date": "2026-11-28T08:55:00.000Z"
   }
 }]
