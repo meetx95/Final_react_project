@@ -1,3 +1,4 @@
+
 import React, { useContext, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { PlayerContext } from "../contex/PlayerContex";
@@ -16,6 +17,7 @@ function SongItem({ id, name, desc, image }) {
         onClick={() => navigate(`/song/${id}`)}
       >
         <img src={image || mediaUrl()} alt={name} className="song-image" />
+
         <button
           aria-label={`Play ${name}`}
           className="song-play-button"
@@ -26,6 +28,7 @@ function SongItem({ id, name, desc, image }) {
         >
           <FaPlay />
         </button>
+
         <button
           aria-label="More options"
           className="song-more-button"
@@ -36,43 +39,50 @@ function SongItem({ id, name, desc, image }) {
         >
           <FaEllipsis />
         </button>
-        {menu && (
-          <div
-            className="song-context-menu"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <button
-              onClick={() => {
-                playNext(id);
-                setMenu(false);
-              }}
-            >
-              <FaPlay /> Play next
-            </button>
-            <button
-              onClick={() => {
-                addToQueue(id);
-                setMenu(false);
-              }}
-            >
-              <FaPlus /> Add to queue
-            </button>
-            <button
-              onClick={() => {
-                navigate(`/song/${id}`);
-                setMenu(false);
-              }}
-            >
-              View song
-            </button>
-          </div>
-        )}
       </div>
+
+      {/* Dropdown is now outside the image wrapper */}
+      {menu && (
+        <div
+          className="song-context-menu"
+          onClick={(e) => e.stopPropagation()}
+        >
+          <button
+            onClick={() => {
+              playNext(id);
+              setMenu(false);
+            }}
+          >
+            <FaPlay /> Play next
+          </button>
+
+          <button
+            onClick={() => {
+              addToQueue(id);
+              setMenu(false);
+            }}
+          >
+            <FaPlus /> Add to queue
+          </button>
+
+          <button
+            onClick={() => {
+              navigate(`/song/${id}`);
+              setMenu(false);
+            }}
+          >
+            View song
+          </button>
+        </div>
+      )}
+
       <h3 onClick={() => navigate(`/song/${id}`)} title={name}>
         {name}
       </h3>
+
       <p title={desc}>{desc}</p>
     </article>
   );
 }
+
 export default SongItem;

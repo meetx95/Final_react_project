@@ -12,6 +12,7 @@ import {
 import { api, mediaUrl } from "../api/api";
 import { useAuth } from "../contex/AuthContext";
 import { PlayerContext } from "../contex/PlayerContex";
+import { FaArrowUpLong } from "react-icons/fa6";
 
 export default function Profile() {
   const { user } = useAuth();
@@ -71,7 +72,7 @@ export default function Profile() {
     <div className="page-padding profile-page profile-redesign">
       <section className="profile-hero">
         <div className="profile-hero-art">
-          <span>YOUR SOUND.</span>
+          <span>YOUR SOUND,</span>
           <span>YOUR SPACE.</span>
         </div>
         <div className="profile-hero-content">
@@ -119,7 +120,9 @@ export default function Profile() {
               <span className="profile-shortcut-icon">{item.icon}</span>
               <b>{item.label}</b>
               <small>{item.count}</small>
-              <span className="profile-shortcut-arrow">↗</span>
+              <span className="profile-shortcut-arrow">
+                <FaArrowUpLong />
+              </span>
             </button>
           ))}
         </div>
